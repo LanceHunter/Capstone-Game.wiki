@@ -29,4 +29,27 @@ To launch a submarine-based missile: Press and hold on the ocean where your subm
 
 You can continue to launch missiles and bombers from any of your continents as long as that continent still has HP and there are still missiles/bombers to launch. When you no longer have a continent with any remaining HP, you lose.
 
-**However**, even if you have lost you can continue to launch submarine-based missiles until you have used them all.
+**However**, even if you have lost you can continue to launch any submarine-based missiles you have until you have used them all.
+
+## Nukes
+
+Each nuke you launch will do 25 points of damage to the continent where it lands.
+
+## Types of forces / The Tripod
+
+* ICBMs - Setup Cost: $100,  Maintenance Cost: $10, Stealth: 5/10, Speed: 2
+* Bombers - Setup Cost: $50, Maintenance Cost: $20, Stealth: 6/10, Speed: 1 (Note: Range limited to targets within 0-1 distance.)
+* Nuclear Subs - Setup Cost: $200, Maintenance Cost: $20, Stealth: 9/10, Speed: 2
+
+## R&D
+
+R&D is your research and development budget. For every $500 you spend on R&D, your nukes will do an additional 5 points of damage and all your forces will have their speed increase by 1.
+
+## Continents
+
+North America - Budget: 1000 - HP: 500 - Oceans: AO, PO - Neighbor distance: SA=0, AA=3, EU=2, AF=3, AU=4
+South America - Budget: 750 - HP: 750 - Oceans: AO, PO - Neighbor distance: NA=0, AA=3, EU=3, AF=2, AU=4
+Asia - Budget: 500 - HP: 1000 - Oceans: IO, PO - Neighbor distance: NA=3, SA=3, EU=0, AF=1, AU=1
+Europe - Budget: 1100 - HP: 400 - Oceans: AO - Neighbor distance: NA=2, SA=3, AA=0, AF=1, AU=5
+Africa - Budget: 600 - HP: 900 - Oceans: AO, IO - Neighbor distance: NA=3, SA=2, AA=1, EU=1, AU=3
+Australia - Budget: 800 - HP: 700 - Oceans: IO, PO - Neighbor distance: NA=4, SA=4, AA=1, EU=5, AF=3
