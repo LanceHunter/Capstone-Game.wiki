@@ -47,9 +47,9 @@ R&D is your research and development budget. For every $500 you spend on R&D, yo
 
 ## Continents
 
-North America - Budget: 1000 - HP: 500 - Oceans: AO, PO - Neighbor distance: SA=0, AA=3, EU=2, AF=3, AU=4
-South America - Budget: 750 - HP: 750 - Oceans: AO, PO - Neighbor distance: NA=0, AA=3, EU=3, AF=2, AU=4
-Asia - Budget: 500 - HP: 1000 - Oceans: IO, PO - Neighbor distance: NA=3, SA=3, EU=0, AF=1, AU=1
-Europe - Budget: 1100 - HP: 400 - Oceans: AO - Neighbor distance: NA=2, SA=3, AA=0, AF=1, AU=5
-Africa - Budget: 600 - HP: 900 - Oceans: AO, IO - Neighbor distance: NA=3, SA=2, AA=1, EU=1, AU=3
+North America - Budget: 1000 - HP: 500 - Oceans: AO, PO - Neighbor distance: SA=0, AA=3, EU=2, AF=3, AU=4  
+South America - Budget: 750 - HP: 750 - Oceans: AO, PO - Neighbor distance: NA=0, AA=3, EU=3, AF=2, AU=4  
+Asia - Budget: 500 - HP: 1000 - Oceans: IO, PO - Neighbor distance: NA=3, SA=3, EU=0, AF=1, AU=1  
+Europe - Budget: 1100 - HP: 400 - Oceans: AO - Neighbor distance: NA=2, SA=3, AA=0, AF=1, AU=5  
+Africa - Budget: 600 - HP: 900 - Oceans: AO, IO - Neighbor distance: NA=3, SA=2, AA=1, EU=1, AU=3  
 Australia - Budget: 800 - HP: 700 - Oceans: IO, PO - Neighbor distance: NA=4, SA=4, AA=1, EU=5, AF=3
