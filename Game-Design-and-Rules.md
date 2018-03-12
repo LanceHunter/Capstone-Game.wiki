@@ -9,11 +9,14 @@ Do you feel lucky?
 ## How to play...
 
 ### Game Start
+
 2-6 players will join the game. Once all players have joined, they will be assigned a random order in which to select their continents from the game board. They will select their continents one-at-a-time until all have been selected. (If there are 2 players, they get 3 continents each. If there are 3 players, they get 2 continents each. If there are 4, 5, or 6 players they will all only get one continent.)
 
 ## "Peacetime"
 
-"Peacetime" is the main phase of the game. A year counter will begin at 1950 and each player will be given their budget. All players will spend that budget between deploying the three types of forces and/or R&D. As the year ends, the players can choose to "declare" any forces they have placed. These forces lose all stealth but are now counted towards the player's "declared forces" total. They can also choose to "disarm" forces, removing a previously-declared force from the board. The player will no longer have to pay for the upkeep to that force.
+"Peacetime" is the main phase of the game. A year counter will begin at 1950 and each player will be given their budget. A new year will begin every 60 seconds.
+
+All players will spend that budget between deploying the three types of forces and/or R&D. As the year ends, the players can choose to "declare" any forces they have placed. These forces lose all stealth but are now counted towards the player's "declared forces" total. They can also choose to "disarm" forces, removing a previously-declared force from the board. The player will no longer have to pay for the upkeep to that force.
 
 If one player's "declared forces" total is both greater than 10 and twice the size of the opponent with the next-highest "declared forces" total, that player wins the game!
 
