@@ -19,9 +19,9 @@ If one player's "declared forces" total is both greater than 10 and twice the si
 
 Note: At the beginning of each year, any non-declared forces may be "discovered" by other players. Only the player who has discovered the forces will know that they are there.
 
-## War
+## War!
 
-If any player at any time chooses to declare war, the game enters War mode. Players will be able to fire missiles and launch bombers from their continent(s) towards other player's continents.
+If any player at **any** time chooses to declare war, the game enters War mode. Players will be able to fire missiles and launch bombers from their continent(s) towards other player's continents.
 
 To launch a missile or bomber: Press and hold on your continent as the missile powers up. Then, drag that missile towards the enemy content. (Note: If bombers are available they will always be used first unless the target continent is outside of their range.)
 
