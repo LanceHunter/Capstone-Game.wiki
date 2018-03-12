@@ -1,4 +1,4 @@
-Here is the wiki for our capstone project.
+Here is the wiki for our capstone project, **Global Thermonuclear War**
 
 The important documents you'll find here...
 
