@@ -22,12 +22,12 @@
 1. Is there already a feature branch for the feature you're working on? If so, go to step 9.
 2. `git checkout dev`
 3. `git pull`
-4. `git checkout (feature branch name)`
+4. `git checkout -b (feature branch name)`
 5. Make one small change.
 6. `git add .`
 7. `git commit -m "First commit for (feature branch name)`
 8. `git push origin (feature branch name)`
-9. `git checkout (personal branch off feature name)`
+9. `git checkout -b (personal branch off feature name)`
 10. Make one small change.
 11. `git push origin (personal branch off feature name)`
 
