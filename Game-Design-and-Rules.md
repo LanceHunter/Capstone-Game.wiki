@@ -40,8 +40,8 @@ Each nuke you launch will do 50 points of damage to the continent where it lands
 
 ## Types of forces / The Tripod
 
-* ICBMs - Setup Cost: $100,  Maintenance Cost: $20, Stealth: 5/10, Speed: 2
-* Bombers - Setup Cost: $50, Maintenance Cost: $10, Stealth: 6/10, Speed: 1 (Note: Range limited to targets within 0-1 distance.)
+* ICBMs - Setup Cost: $100,  Maintenance Cost: $20, Stealth: 7/10, Speed: 2
+* Bombers - Setup Cost: $50, Maintenance Cost: $10, Stealth: 8/10, Speed: 1 (Note: Range limited to targets within 0-1 distance.)
 * Nuclear Subs - Setup Cost: $200, Maintenance Cost: $20, Stealth: 9/10, Speed: 2
 
 ## R&D
