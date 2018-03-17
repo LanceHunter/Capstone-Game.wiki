@@ -46,7 +46,7 @@ Each nuke you launch will do 50 points of damage to the continent where it lands
 
 ## R&D
 
-R&D is your research and development budget. For every $500 you spend on R&D, your nukes will do an additional 5 points of damage and all your forces will have their speed increase by 1.
+R&D is your research and development budget. It can go into two areas: "Speed" or "Damage". For every $500 you spend on damage R&D, your nukes will do an additional 5 points of damage. For every $500 you spend on speed R&D your forces will have their speed increase by 1.
 
 ## Continents
 
