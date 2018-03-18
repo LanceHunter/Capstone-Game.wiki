@@ -1,3 +1,4 @@
+## /pregame
 **/pregame/setup**  
 * What does this do? Create a brand new game object in Firebase with a unique ID.
 * Send: POST request to this URL with no body.
@@ -45,3 +46,11 @@
 `  "gameID" : "game1234"`  
 `}`  
 * Receive: A 200 of it worked. An error message if the gameID is invalid. (Also, the players will now see that their yearly budgets have been allocated in the game object.)
+
+## /peacetime
+
+Coming soon.
+
+## /war
+
+Coming soon.
