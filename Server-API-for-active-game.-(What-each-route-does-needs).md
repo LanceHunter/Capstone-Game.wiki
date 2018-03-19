@@ -111,4 +111,24 @@
 
 ## /war
 
-Coming soon.
+**/war/shot**
+* What does this do? Decrements the force type used for a shot and does damage to the target, reducing its HP.
+* Send : PUT request to route with a JSON body containing gameID, launchID (location shot is coming from), targetID (location shot is going), and type (a string saying "bomber" or "icbm")  
+`{`  
+`  "gameID" : "game1234",`  
+`  "launchID" : "asia",`  
+`  "targetID" : "europe",`  
+`  "type" : "bomber"`  
+`}`  
+* Receive: A 200 if things worked properly. An error if there are not enough of force type in launch location, if the type is not valid, or if the shot is outside the range.
+
+**/war/subshot**
+* What does this do? Decrements the force type used for a shot and does damage to the target, reducing its HP.
+* Send : PUT request to route with a JSON body containing gameID, launchID (location shot is coming from), targetID (location shot is going), and shooterID (the playerID of the shooter)  
+`{`  
+`  "gameID" : "game1234",`  
+`  "launchID" : "atlantic",`  
+`  "targetID" : "europe",`  
+`  "shooterID" : "John"`  
+`}`  
+* Receive: A 200 if things worked properly. An error if there are not enough subs in launch location, if the type is not valid, or if the shot is outside the range.
