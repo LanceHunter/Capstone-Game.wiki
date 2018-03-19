@@ -53,7 +53,7 @@
 **/peacetime/deployicbm**  
 **/peacetime/deploysub**  
 * What do these do? Lets a player put forces on the "board". (All 3 behave the same, just affecting different types of forces)
-* Send: PUT request to either of these routes, with a JSON body containing the gameID, playerID, location, and quantity. (The total amount player deployed must cost less than the player's remaining budget, and the location must be a valid location for player.)
+* Send: PUT request to either of these routes, with a JSON body containing the gameID, playerID, location, and quantity. (The total amount player deployed must cost less than the player's remaining budget, and the location must be a valid location for player.)  
 `{`  
 `  "gameID" : "game1234",`  
 `  "playerID" : "Tom",`  
@@ -67,7 +67,7 @@
 **/peacetime/declareicbm**  
 **/peacetime/declaresub**  
 * What do these do? Lets a player declare one of their deployed forces so their existence is public knowledge. (All 3 behave the same, just affecting different types of forces)
-* Send: PUT request to either of these routes, with a JSON body containing the gameID, playerID, location, and quantity. (The total amount player declares cannot be higher than the total amount of forces in that location.)
+* Send: PUT request to either of these routes, with a JSON body containing the gameID, playerID, location, and quantity. (The total amount player declares cannot be higher than the total amount of forces in that location.)  
 `{`  
 `  "gameID" : "game1234",`  
 `  "playerID" : "John",`  
@@ -80,7 +80,7 @@
 **/peacetime/disarmicbm**  
 **/peacetime/disarmsub**  
 * What do these do? Lets a player disarm their forces so they are removed from the board and game object. (All 3 behave the same, just affecting different types of forces)
-* Send: PUT request to either of these routes, with a JSON body containing the gameID, playerID, location, and quantity. (Declared forces in that area will be reduced along with the total forces.)
+* Send: PUT request to either of these routes, with a JSON body containing the gameID, playerID, location, and quantity. (Declared forces in that area will be reduced along with the total forces.)  
 `{`  
 `  "gameID" : "game1234",`  
 `  "playerID" : "Tom",`  
@@ -91,7 +91,7 @@
 
 **/peacetime/spendrnd**  
 * What does this do? Let players spend their budget to increase their Speed or Damage R&D levels.
-* Send: PUT request to route with a JSON body containing gameID, playerID, quantity (integer), and type (must be the exact string "speed" or "damage")
+* Send: PUT request to route with a JSON body containing gameID, playerID, quantity (integer), and type (must be the exact string "speed" or "damage")  
 `{`  
 `  "gameID" : "game3806",`  
 `  "playerID" : "Toni",`  
@@ -102,7 +102,7 @@
 
 **/peacetime/yearcomplete**  
 * What does this do? Lets a player tell the game that their year is complete (that they are done with their actions for that year). Then, if every other player has also marked their year as complete, it will begin the new year by refreshing everyone's budgets.
-* Send : POST request to route with a JSON body containing gameID and playerID.
+* Send : POST request to route with a JSON body containing gameID and playerID.  
 `{`  
 `  "gameID" : "game3806",`  
 `  "playerID" : "Tim"`  
