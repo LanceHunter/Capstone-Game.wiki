@@ -1,6 +1,6 @@
 ## The goal...
 
-In this game, you play as an international power, pitted against other powers in an arms race. You select territory, build your nuclear arsenal, and hope to gain global dominance without firing a single shot.
+You are an international power, pitted against the rest of the world in an arms race. Select territory, build your nuclear arsenal, and hope to gain global dominance without firing a single shot.
 
 You can win the game by having a declared arsenal that is twice the size of your next-strongest opponent. Or, if you're feeling lucky, by winning a global thermonuclear war...
 
@@ -10,17 +10,19 @@ Do you feel lucky?
 
 ### Game Start
 
-2-6 players will join the game. Once all players have joined, they will be assigned a random order in which to select their continents from the game board. They will select their continents one-at-a-time until all have been selected. (If there are 2 players, they get 3 continents each. If there are 3 players, they get 2 continents each. If there are 4, 5, or 6 players they will all only get one continent.)
+2 or 3 players can join the game. Once all players have joined, they will be assigned a random order in which to select their continents from the game board. They will select their continents one-at-a-time until all have been selected. (If there are 2 players, they get 3 continents each. If there are 3 players, they get 2 continents each.)
 
 ## "Peacetime"
 
-"Peacetime" is the main phase of the game. A year counter will begin at 1950 and each player will be given their budget. A new year will begin every 60 seconds.
+"Peacetime" is the main phase of the game. A year counter will begin at 1950 and each player will be given their budget.
 
-All players will spend that budget between deploying the three types of forces and/or R&D. As the year ends, the players can choose to "declare" any forces they have placed. These forces lose all stealth but are now counted towards the player's "declared forces" total. They can also choose to "disarm" forces, removing a previously-declared force from the board. The player will no longer have to pay for the upkeep to that force.
+Players will spend their budgets deploying the three types of forces and/or spending on the two types of R&D. At any time, players can choose to "declare" any forces they have placed. These forces lose all stealth and become visible on the board, but are now counted towards the player's "declared forces" total. They can also choose to "disarm" forces, removing a previously-deployed force from the board. The player will no longer have to pay for the upkeep to that force.
 
 If one player's "declared forces" total is both greater than 10 and twice the size of the opponent with the next-highest "declared forces" total, that player wins the game!
 
-Note: At the beginning of each year, any non-declared forces may be "discovered" by other players. Only the player who has discovered the forces will know that they are there.
+Note: At the beginning of each year, any non-declared forces may be "discovered" by other players' spies. Only the player whose spies have discovered the forces will know that they are there.
+
+When a player has finished taking all the actions they want to take for that year, they will then choose to end their year. When all players in the game have ended their year, a new year will begin. All players will then receive their budget for the new year (minus the upkeep cost of their existing forces).
 
 ## War!
 
