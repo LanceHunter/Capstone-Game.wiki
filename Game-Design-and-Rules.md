@@ -26,13 +26,15 @@ When a player has finished taking all the actions they want to take for that yea
 
 ## War!
 
-If any player at **any** time chooses to declare war, the game enters War mode. Players will be able to fire missiles and launch bombers from their continent(s) towards other player's continents.
+If any player at **any** time chooses to declare war, the game enters **War** mode. Players will be able to fire missiles and launch bombers from their continents towards another player's continents.
 
-To launch a missile or bomber: Press and hold on your continent as the missile powers up. Then, drag that missile towards the enemy content. (Note: If bombers are available they will always be used first unless the target continent is outside of their range.)
+To launch a missile or bomber: Point at the missile or bomber icon on your continent. Then, drag towards the enemy content. The bomber or missile nuke will then begin a launch countdown to fire its nuke at the target continent.
 
-To launch a submarine-based missile: Press and hold on the ocean where your submarines are deployed and then drag to the target continent.
+To launch a submarine-based missile: Press on the submarine that is your color in the ocean where your submarines are deployed, then drag to the target continent.
 
-You can continue to launch missiles and bombers from any of your continents as long as that continent still has HP and there are still missiles/bombers to launch. When you no longer have a continent with any remaining HP, you lose.
+You can continue to launch missiles and bombers from any of your continents for as long as that continent still has HP and there are still missiles/bombers to launch.
+
+When you no longer have a continent with any remaining HP, you lose.
 
 **However**, even if you have lost you can continue to launch any submarine-based missiles you have until you have used them all.
 
@@ -48,7 +50,7 @@ Each nuke you launch will do 50 points of damage to the continent where it lands
 
 ## R&D
 
-R&D is your research and development budget. It can go into two areas: "Speed" or "Damage". For every $500 you spend on damage R&D, your nukes will do an additional 5 points of damage. For every $500 you spend on speed R&D your forces will have their speed increase by 1.
+R&D is your research and development budget. It can go into two areas: "Speed" or "Damage". For every $500 you spend on Damage R&D, your nukes will do an additional 5 points of damage. For every $500 you spend on Speed R&D your forces will have their speed increase by 1 (making their launch countdown faster).
 
 ## Continents
 
