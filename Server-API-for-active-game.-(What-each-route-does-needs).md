@@ -102,12 +102,20 @@
 
 **/peacetime/yearcomplete**  
 * What does this do? Lets a player tell the game that their year is complete (that they are done with their actions for that year). Then, if every other player has also marked their year as complete, it will begin the new year by refreshing everyone's budgets.
-* Send : POST request to route with a JSON body containing gameID and playerID.  
+* Send: A POST request to route with a JSON body containing gameID and playerID.  
 `{`  
-`  "gameID" : "game3806",`  
+`  "gameID" : "game1234",`  
 `  "playerID" : "Tim"`  
 `}`  
 * Receive: A 200 if things worked properly. An error if gameID or playerID is invalid.
+
+**/peacetime/declarewar**
+* What does this to? Starts the WAR mode of the game.
+* Send: A POST request to route with a JSON body containing the gameID.  
+`{`  
+`  "gameID" : "game1234",`  
+`}`  
+* Receive: A 200 is all is good.
 
 ## /war
 
