@@ -47,6 +47,16 @@
 `}`  
 * Receive: A 200 of it worked. An error message if the gameID is invalid. (Also, the players will now see that their yearly budgets have been allocated in the game object.)
 
+**/pregame/cleanup**
+* What does this do? Tells the server that you are done with this game and deletes the game instance from Firebase.
+* Send: POST request to this URL, with a JSON body that contains the gameID.  
+`{`  
+`  "gameID" : "game1234"`  
+`}`  
+* Receive: A 200 of it worked. An error message if the gameID is invalid.
+
+
+
 ## /peacetime
 
 **/peacetime/deploybomber**  
