@@ -1,6 +1,6 @@
 Here is the wiki for our capstone project, **Global Thermonuclear War**
 
-[Instructions on how to play the game.](https://github.com/LanceHunter/Capstone-Game/wiki/How-to-Play)  
+[Instructions for playing the game.](https://github.com/LanceHunter/Capstone-Game/wiki/How-to-Play)  
 [Game Design Doc](https://github.com/LanceHunter/Capstone-Game/wiki/Game-Design-and-Rules)
 
 
