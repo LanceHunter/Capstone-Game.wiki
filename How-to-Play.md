@@ -67,5 +67,3 @@ NOTE: You are able to select 3 continents if there are 2 players, or 2 continent
 5. Submarines can always fire until they run out of missiles. Even if all your continents have been destroyed, if you have submarines available you can still destroy your enemies to make sure they lose as well. 
 
 ![War in action](https://github.com/LanceHunter/Capstone-Game/blob/master/howToImages/howTo10.jpg)
-
-![Live Gameplay](https://github.com/LanceHunter/Capstone-Game/blob/master/GTNW.mov)
